@@ -1,1 +1,1 @@
-window.NOTICE_DATA={"updated":"2026-12-23 10:56","status":"error","error":"The request was canceled due to the configured HttpClient.Timeout of 60 seconds elapsing.","items":[]};
+window.NOTICE_DATA={"updated":"2026-12-24 11:11","status":"error","error":"The request was canceled due to the configured HttpClient.Timeout of 60 seconds elapsing.","items":[]};
